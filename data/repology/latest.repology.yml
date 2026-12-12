@@ -1,21 +1,69 @@
-- repo: gnuguix
-  srcname: python-pdfminer-six
-  binname: python-pdfminer-six
-  visiblename: python-pdfminer-six
-  version: "20260107"
-  origversion: null
-  status: newest
-  summary: PDF parser and analyzer
-- repo: pypi
-  srcname: pdfminer.six
-  binname: pdfminer.six
-  visiblename: pdfminer.six
-  version: "20260107"
-  origversion: null
-  status: newest
-  summary: PDF parser and analyzer
-- repo: kali_rolling
-  subrepo: main
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: pdfminer
+  binnames:
+    - python3-pdfminer
+    - pdfminer-data
+  visiblename: pdfminer
+  version: "20221105"
+  origversion: 20221105+dfsg-1.1~deb12u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - dkg@fifthhorseman.net
+    - eriol@debian.org
+  categories:
+    - python
+- repo: debian_12
+  subrepo: bookworm-security/main
+  srcname: pdfminer
+  binnames:
+    - python3-pdfminer
+    - pdfminer-data
+  visiblename: pdfminer
+  version: "20221105"
+  origversion: 20221105+dfsg-1.1~deb12u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - dkg@fifthhorseman.net
+    - eriol@debian.org
+  categories:
+    - python
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: pdfminer
+  binnames:
+    - python3-pdfminer
+    - pdfminer-data
+  visiblename: pdfminer
+  version: "20221105"
+  origversion: 20221105+dfsg-1.1~deb13u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - dkg@fifthhorseman.net
+    - eriol@debian.org
+  categories:
+    - python
+- repo: debian_13
+  subrepo: trixie-security/main
+  srcname: pdfminer
+  binnames:
+    - python3-pdfminer
+    - pdfminer-data
+  visiblename: pdfminer
+  version: "20221105"
+  origversion: 20221105+dfsg-1.1~deb13u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - dkg@fifthhorseman.net
+    - eriol@debian.org
+  categories:
+    - python
+- repo: debian_14
+  subrepo: forky/main
   srcname: pdfminer
   binnames:
     - python3-pdfminer
@@ -30,6 +78,88 @@
     - eriol@debian.org
   categories:
     - python
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: pdfminer
+  binnames:
+    - python3-pdfminer
+    - pdfminer-data
+  visiblename: pdfminer
+  version: "20260107"
+  origversion: 20260107+dfsg-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - dkg@fifthhorseman.net
+    - eriol@debian.org
+  categories:
+    - python
+- repo: deepin_25
+  subrepo: community
+  srcname: pdfminer
+  binnames:
+    - python3-pdfminer
+    - pdfminer-data
+  visiblename: pdfminer
+  version: "20221105"
+  origversion: 20221105+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - dkg@fifthhorseman.net
+    - eriol@debian.org
+  categories:
+    - python
+- repo: epel_7
+  srcname: python-pdfminer
+  visiblename: python-pdfminer
+  version: "20160614"
+  origversion: 20160614-6.el7
+  status: outdated
+  summary: Tool for extracting information from PDF documents
+  licenses:
+    - MIT and Public Domain and APAFML and BSD
+  categories:
+    - Unspecified
+- repo: epel_8
+  srcname: python-pdfminer
+  visiblename: python-pdfminer
+  version: "20220319"
+  origversion: 20220319-3.el8
+  status: outdated
+  summary: Tool for extracting information from PDF documents
+  licenses:
+    - MIT and Public Domain and APAFML and BSD and (ASL 2.0 and MIT)
+  categories:
+    - Unspecified
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: pdfminer
+  binnames:
+    - python3-pdfminer
+    - pdfminer-data
+  visiblename: pdfminer
+  version: "20260107"
+  origversion: 20260107+dfsg-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - dkg@fifthhorseman.net
+    - eriol@debian.org
+  categories:
+    - python
+- repo: aosc
+  srcname: app-doc/pdfminer
+  binname: pdfminer
+  visiblename: pdfminer
+  version: "20260107"
+  origversion: null
+  status: newest
+  summary: Python PDF Parser
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - doc
 - repo: alpine_3_18
   subrepo: community
   srcname: py3-pdfminer
@@ -54,17 +184,6 @@
   summary: Precompiled Python bytecode for py3-pdfminer
   maintainers:
     - clandmeter@alpinelinux.org
-  licenses:
-    - MIT
-- repo: arch
-  subrepo: extra
-  srcname: python-pdfminer
-  binname: python-pdfminer
-  visiblename: python-pdfminer
-  version: "20260107"
-  origversion: 20260107-1
-  status: newest
-  summary: Python PDF Parser
   licenses:
     - MIT
 - repo: alpine_3_19
@@ -182,16 +301,6 @@
   summary: Python PDF Parser
   maintainers:
     - clandmeter@alpinelinux.org
-  licenses:
-    - MIT
-- repo: blackarch
-  srcname: python2-pdfminer
-  binname: python2-pdfminer
-  visiblename: python2-pdfminer
-  version: "20140328"
-  origversion: 20140328-4
-  status: outdated
-  summary: A tool for extracting information from PDF documents.
   licenses:
     - MIT
 - repo: alpine_3_23
@@ -315,18 +424,27 @@
     - MIT
   categories:
     - Other
-- repo: aosc
-  srcname: app-doc/pdfminer
-  binname: pdfminer
-  visiblename: pdfminer
+- repo: arch
+  subrepo: extra
+  srcname: python-pdfminer
+  binname: python-pdfminer
+  visiblename: python-pdfminer
   version: "20260107"
-  origversion: null
+  origversion: 20260107-1
   status: newest
   summary: Python PDF Parser
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - doc
+  licenses:
+    - MIT
+- repo: blackarch
+  srcname: python2-pdfminer
+  binname: python2-pdfminer
+  visiblename: python2-pdfminer
+  version: "20140328"
+  origversion: 20140328-4
+  status: outdated
+  summary: A tool for extracting information from PDF documents.
+  licenses:
+    - MIT
 - repo: chromebrew
   srcname: py3_pdfminer_six
   visiblename: py3_pdfminer_six
@@ -336,22 +454,6 @@
   summary: PDFminer.six is a community maintained fork of PDFminer.
   licenses:
     - MIT
-- repo: debian_11
-  subrepo: bullseye-security/main
-  srcname: pdfminer
-  binnames:
-    - python3-pdfminer
-    - pdfminer-data
-  visiblename: pdfminer
-  version: "20200726"
-  origversion: 20200726-1+deb11u2
-  status: outdated
-  maintainers:
-    - python-modules-team@lists.alioth.debian.org
-    - dkg@fifthhorseman.net
-    - eriol@debian.org
-  categories:
-    - python
 - repo: debian_11
   subrepo: bullseye/main
   srcname: pdfminer
@@ -368,114 +470,18 @@
     - eriol@debian.org
   categories:
     - python
-- repo: debian_12
-  subrepo: bookworm-security/main
+- repo: debian_11
+  subrepo: bullseye-security/main
   srcname: pdfminer
   binnames:
     - python3-pdfminer
     - pdfminer-data
   visiblename: pdfminer
-  version: "20221105"
-  origversion: 20221105+dfsg-1.1~deb12u1
+  version: "20200726"
+  origversion: 20200726-1+deb11u2
   status: outdated
   maintainers:
-    - team+python@tracker.debian.org
-    - dkg@fifthhorseman.net
-    - eriol@debian.org
-  categories:
-    - python
-- repo: debian_12
-  subrepo: bookworm/main
-  srcname: pdfminer
-  binnames:
-    - python3-pdfminer
-    - pdfminer-data
-  visiblename: pdfminer
-  version: "20221105"
-  origversion: 20221105+dfsg-1.1~deb12u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - dkg@fifthhorseman.net
-    - eriol@debian.org
-  categories:
-    - python
-- repo: debian_13
-  subrepo: trixie-security/main
-  srcname: pdfminer
-  binnames:
-    - python3-pdfminer
-    - pdfminer-data
-  visiblename: pdfminer
-  version: "20221105"
-  origversion: 20221105+dfsg-1.1~deb13u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - dkg@fifthhorseman.net
-    - eriol@debian.org
-  categories:
-    - python
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: pdfminer
-  binnames:
-    - python3-pdfminer
-    - pdfminer-data
-  visiblename: pdfminer
-  version: "20221105"
-  origversion: 20221105+dfsg-1.1~deb13u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - dkg@fifthhorseman.net
-    - eriol@debian.org
-  categories:
-    - python
-- repo: debian_14
-  subrepo: forky/main
-  srcname: pdfminer
-  binnames:
-    - python3-pdfminer
-    - pdfminer-data
-  visiblename: pdfminer
-  version: "20260107"
-  origversion: 20260107+dfsg-1
-  status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - dkg@fifthhorseman.net
-    - eriol@debian.org
-  categories:
-    - python
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: pdfminer
-  binnames:
-    - python3-pdfminer
-    - pdfminer-data
-  visiblename: pdfminer
-  version: "20260107"
-  origversion: 20260107+dfsg-1
-  status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - dkg@fifthhorseman.net
-    - eriol@debian.org
-  categories:
-    - python
-- repo: deepin_25
-  subrepo: community
-  srcname: pdfminer
-  binnames:
-    - python3-pdfminer
-    - pdfminer-data
-  visiblename: pdfminer
-  version: "20221105"
-  origversion: 20221105+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
+    - python-modules-team@lists.alioth.debian.org
     - dkg@fifthhorseman.net
     - eriol@debian.org
   categories:
@@ -496,44 +502,6 @@
     - eriol@debian.org
   categories:
     - python
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: pdfminer
-  binnames:
-    - python3-pdfminer
-    - pdfminer-data
-  visiblename: pdfminer
-  version: "20260107"
-  origversion: 20260107+dfsg-1
-  status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - dkg@fifthhorseman.net
-    - eriol@debian.org
-  categories:
-    - python
-- repo: epel_7
-  srcname: python-pdfminer
-  visiblename: python-pdfminer
-  version: "20160614"
-  origversion: 20160614-6.el7
-  status: outdated
-  summary: Tool for extracting information from PDF documents
-  licenses:
-    - MIT and Public Domain and APAFML and BSD
-  categories:
-    - Unspecified
-- repo: epel_8
-  srcname: python-pdfminer
-  visiblename: python-pdfminer
-  version: "20220319"
-  origversion: 20220319-3.el8
-  status: outdated
-  summary: Tool for extracting information from PDF documents
-  licenses:
-    - MIT and Public Domain and APAFML and BSD and (ASL 2.0 and MIT)
-  categories:
-    - Unspecified
 - repo: epel_9
   srcname: python-pdfminer
   binnames:
@@ -564,22 +532,6 @@
   categories:
     - Unspecified
 - repo: fedora_40
-  subrepo: updates
-  srcname: python-pdfminer
-  binnames:
-    - python3-pdfminer
-    - python-pdfminer-doc
-    - python3-pdfminer+image
-  visiblename: python-pdfminer
-  version: "20240706"
-  origversion: 20240706-1.fc40
-  status: outdated
-  summary: Tool for extracting information from PDF documents
-  licenses:
-    - MIT AND LicenseRef-Fedora-Public-Domain AND APAFML AND BSD-3-Clause AND (Apache-2.0 AND MIT) AND Adobe-Glyph
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: release
   srcname: python-pdfminer
   binnames:
@@ -590,6 +542,22 @@
   version: "20231228"
   origversion: 20231228-3.fc40
   status: legacy
+  summary: Tool for extracting information from PDF documents
+  licenses:
+    - MIT AND LicenseRef-Fedora-Public-Domain AND APAFML AND BSD-3-Clause AND (Apache-2.0 AND MIT) AND Adobe-Glyph
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: updates
+  srcname: python-pdfminer
+  binnames:
+    - python3-pdfminer
+    - python-pdfminer-doc
+    - python3-pdfminer+image
+  visiblename: python-pdfminer
+  version: "20240706"
+  origversion: 20240706-1.fc40
+  status: outdated
   summary: Tool for extracting information from PDF documents
   licenses:
     - MIT AND LicenseRef-Fedora-Public-Domain AND APAFML AND BSD-3-Clause AND (Apache-2.0 AND MIT) AND Adobe-Glyph
@@ -660,21 +628,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: python-pdfminer
-  binnames:
-    - python3-pdfminer
-    - python3-pdfminer+image
-  visiblename: python-pdfminer
-  version: "20250506"
-  origversion: 20250506-5.fc43
-  status: legacy
-  summary: Tool for extracting information from PDF documents
-  licenses:
-    - MIT AND LicenseRef-Fedora-Public-Domain AND APAFML AND BSD-3-Clause AND (Apache-2.0 AND MIT) AND Adobe-Glyph
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: python-pdfminer
   binnames:
@@ -684,6 +637,21 @@
   version: "20260107"
   origversion: 20260107-1.fc43
   status: newest
+  summary: Tool for extracting information from PDF documents
+  licenses:
+    - MIT AND LicenseRef-Fedora-Public-Domain AND APAFML AND BSD-3-Clause AND (Apache-2.0 AND MIT) AND Adobe-Glyph
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: python-pdfminer
+  binnames:
+    - python3-pdfminer
+    - python3-pdfminer+image
+  visiblename: python-pdfminer
+  version: "20250506"
+  origversion: 20250506-5.fc43
+  status: legacy
   summary: Tool for extracting information from PDF documents
   licenses:
     - MIT AND LicenseRef-Fedora-Public-Domain AND APAFML AND BSD-3-Clause AND (Apache-2.0 AND MIT) AND Adobe-Glyph
@@ -735,18 +703,6 @@
   categories:
     - Unspecified
 - repo: freebsd
-  srcname: textproc/py-pdfminer.six
-  binname: py312-pdfminer.six
-  visiblename: textproc/py-pdfminer.six
-  version: "20260107"
-  origversion: null
-  status: newest
-  summary: PDF parser and analyzer
-  maintainers:
-    - kai@freebsd.org
-  categories:
-    - textproc
-- repo: freebsd
   srcname: graphics/py-pdfminer-six
   binname: py312-pdfminer-six
   visiblename: graphics/py-pdfminer-six
@@ -758,6 +714,18 @@
     - yuri@freebsd.org
   categories:
     - graphics
+- repo: freebsd
+  srcname: textproc/py-pdfminer.six
+  binname: py312-pdfminer.six
+  visiblename: textproc/py-pdfminer.six
+  version: "20260107"
+  origversion: null
+  status: newest
+  summary: PDF parser and analyzer
+  maintainers:
+    - kai@freebsd.org
+  categories:
+    - textproc
 - repo: gentoo
   srcname: app-text/pdfminer
   visiblename: app-text/pdfminer
@@ -784,6 +752,30 @@
     - MIT
   categories:
     - app-text
+- repo: gnuguix
+  srcname: python-pdfminer-six
+  binname: python-pdfminer-six
+  visiblename: python-pdfminer-six
+  version: "20260107"
+  origversion: null
+  status: newest
+  summary: PDF parser and analyzer
+- repo: kali_rolling
+  subrepo: main
+  srcname: pdfminer
+  binnames:
+    - python3-pdfminer
+    - pdfminer-data
+  visiblename: pdfminer
+  version: "20260107"
+  origversion: 20260107+dfsg-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - dkg@fifthhorseman.net
+    - eriol@debian.org
+  categories:
+    - python
 - repo: liguros_stable
   srcname: app-text/pdfminer
   visiblename: app-text/pdfminer
@@ -870,21 +862,6 @@
     - python
 - repo: macports
   srcname: python/py-pdfminer
-  binname: py314-pdfminer
-  visiblename: py314-pdfminer
-  version: "20260107"
-  origversion: null
-  status: newest
-  summary: Python pdf extraction package
-  maintainers:
-    - eborisch@macports
-    - eborisch@github
-  licenses:
-    - MIT
-  categories:
-    - python
-- repo: macports
-  srcname: python/py-pdfminer
   binname: py312-pdfminer
   visiblename: py312-pdfminer
   version: "20260107"
@@ -902,6 +879,21 @@
   srcname: python/py-pdfminer
   binname: py313-pdfminer
   visiblename: py313-pdfminer
+  version: "20260107"
+  origversion: null
+  status: newest
+  summary: Python pdf extraction package
+  maintainers:
+    - eborisch@macports
+    - eborisch@github
+  licenses:
+    - MIT
+  categories:
+    - python
+- repo: macports
+  srcname: python/py-pdfminer
+  binname: py314-pdfminer
+  visiblename: py314-pdfminer
   version: "20260107"
   origversion: null
   status: newest
@@ -1005,8 +997,8 @@
   licenses:
     - spdx:MIT
 - repo: nix_stable_24_05
-  srcname: python312Packages.pdfminer-six
-  visiblename: python3.12-pdfminer-six
+  srcname: pdfminer
+  visiblename: pdfminer-six
   version: "20231228"
   origversion: null
   status: outdated
@@ -1015,8 +1007,6 @@
     - iuns@outlook.fr
   licenses:
     - MIT
-  categories:
-    - python312Packages
 - repo: nix_stable_24_05
   srcname: python311Packages.pdfminer-six
   visiblename: python3.11-pdfminer-six
@@ -1031,8 +1021,8 @@
   categories:
     - python311Packages
 - repo: nix_stable_24_05
-  srcname: pdfminer
-  visiblename: pdfminer-six
+  srcname: python312Packages.pdfminer-six
+  visiblename: python3.12-pdfminer-six
   version: "20231228"
   origversion: null
   status: outdated
@@ -1041,6 +1031,8 @@
     - iuns@outlook.fr
   licenses:
     - MIT
+  categories:
+    - python312Packages
 - repo: nix_stable_24_11
   srcname: pdfminer
   visiblename: pdfminer-six
@@ -1129,6 +1121,17 @@
   categories:
     - python313Packages
 - repo: nix_stable_25_11
+  srcname: pdfminer
+  visiblename: pdfminer-six
+  version: "20251107"
+  origversion: null
+  status: outdated
+  summary: PDF parser and analyzer
+  maintainers:
+    - iuns@outlook.fr
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
   srcname: python312Packages.pdfminer-six
   visiblename: python3.12-pdfminer-six
   version: "20251107"
@@ -1141,17 +1144,6 @@
     - MIT
   categories:
     - python312Packages
-- repo: nix_stable_25_11
-  srcname: pdfminer
-  visiblename: pdfminer-six
-  version: "20251107"
-  origversion: null
-  status: outdated
-  summary: PDF parser and analyzer
-  maintainers:
-    - iuns@outlook.fr
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: python313Packages.pdfminer-six
   visiblename: pdfminer-six
@@ -1189,20 +1181,17 @@
     - MIT
   categories:
     - python314Packages
-- repo: openeuler_25_03
-  srcname: python-pdfminer.six
-  binnames:
-    - python3-pdfminer.six
-    - python-pdfminer.six-help
-  visiblename: python-pdfminer.six
-  version: "20240706"
-  origversion: 20240706-2.oe2503
-  status: outdated
-  summary: PDF parser and analyzer.
+- repo: nix_stable_26_11
+  srcname: pdfminer
+  visiblename: pdfminer-six
+  version: "20260107"
+  origversion: null
+  status: newest
+  summary: PDF parser and analyzer
+  maintainers:
+    - iuns@outlook.fr
   licenses:
     - MIT
-  categories:
-    - Unspecified
 - repo: nix_stable_26_11
   srcname: python314Packages.pdfminer-six
   visiblename: pdfminer-six
@@ -1217,30 +1206,6 @@
   categories:
     - python314Packages
 - repo: nix_stable_26_11
-  srcname: pdfminer
-  visiblename: pdfminer-six
-  version: "20260107"
-  origversion: null
-  status: newest
-  summary: PDF parser and analyzer
-  maintainers:
-    - iuns@outlook.fr
-  licenses:
-    - MIT
-- repo: nix_stable_26_11
-  srcname: python313Packages.pdfminer-six
-  visiblename: pdfminer-six
-  version: "20260107"
-  origversion: null
-  status: newest
-  summary: PDF parser and analyzer
-  maintainers:
-    - iuns@outlook.fr
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: nix_unstable
   srcname: python313Packages.pdfminer-six
   visiblename: pdfminer-six
   version: "20260107"
@@ -1277,6 +1242,19 @@
     - iuns@outlook.fr
   licenses:
     - MIT
+- repo: nix_unstable
+  srcname: python313Packages.pdfminer-six
+  visiblename: pdfminer-six
+  version: "20260107"
+  origversion: null
+  status: newest
+  summary: PDF parser and analyzer
+  maintainers:
+    - iuns@outlook.fr
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
 - repo: openbsd
   srcname: textproc/py-pdfminer
   binname: py3-pdfminer
@@ -1317,16 +1295,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: pypi
-  srcname: pdfminer
-  binname: pdfminer
-  visiblename: pdfminer
-  version: "20191125"
-  origversion: null
-  status: legacy
-  summary: PDF parser and analyzer
-  maintainers:
-    - yusuke@shinyama.jp
 - repo: openeuler_24_09
   srcname: python-pdfminer.six
   binnames:
@@ -1335,6 +1303,20 @@
   visiblename: python-pdfminer.six
   version: "20231228"
   origversion: 20231228-1.oe2409
+  status: outdated
+  summary: PDF parser and analyzer.
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: openeuler_25_03
+  srcname: python-pdfminer.six
+  binnames:
+    - python3-pdfminer.six
+    - python-pdfminer.six-help
+  visiblename: python-pdfminer.six
+  version: "20240706"
+  origversion: 20240706-2.oe2503
   status: outdated
   summary: PDF parser and analyzer.
   licenses:
@@ -1390,6 +1372,22 @@
   categories:
     - Development/Python
 - repo: openmandriva_rolling
+  subrepo: unsupported/release
+  srcname: python-pdfminer
+  binnames:
+    - python-pdfminer
+  visiblename: python-pdfminer
+  version: "20260107"
+  origversion: 20260107-1
+  status: newest
+  summary: PDF parser and analyzer
+  maintainers:
+    - uro@urogaming.co.uk
+  licenses:
+    - MIT and Public Domain and APAFML and BSD and (ASL 2.0 and MIT)
+  categories:
+    - Development/Python
+- repo: openmandriva_rolling
   subrepo: main/release
   srcname: python-pdfminer
   binnames:
@@ -1419,22 +1417,6 @@
     - mandian@tutanota.com
   licenses:
     - MIT
-  categories:
-    - Development/Python
-- repo: openmandriva_rolling
-  subrepo: unsupported/release
-  srcname: python-pdfminer
-  binnames:
-    - python-pdfminer
-  visiblename: python-pdfminer
-  version: "20260107"
-  origversion: 20260107-1
-  status: newest
-  summary: PDF parser and analyzer
-  maintainers:
-    - uro@urogaming.co.uk
-  licenses:
-    - MIT and Public Domain and APAFML and BSD and (ASL 2.0 and MIT)
   categories:
     - Development/Python
 - repo: openmandriva_cooker
@@ -1521,22 +1503,6 @@
   categories:
     - Unspecified
 - repo: pardus_21
-  subrepo: main
-  srcname: pdfminer
-  binnames:
-    - python3-pdfminer
-    - pdfminer-data
-  visiblename: pdfminer
-  version: "20200726"
-  origversion: 20200726-1
-  status: outdated
-  maintainers:
-    - python-modules-team@lists.alioth.debian.org
-    - dkg@fifthhorseman.net
-    - eriol@debian.org
-  categories:
-    - python
-- repo: pardus_21
   subrepo: updates/main
   srcname: pdfminer
   binnames:
@@ -1545,6 +1511,22 @@
   visiblename: pdfminer
   version: "20200726"
   origversion: 20200726-1+deb11u2
+  status: outdated
+  maintainers:
+    - python-modules-team@lists.alioth.debian.org
+    - dkg@fifthhorseman.net
+    - eriol@debian.org
+  categories:
+    - python
+- repo: pardus_21
+  subrepo: main
+  srcname: pdfminer
+  binnames:
+    - python3-pdfminer
+    - pdfminer-data
+  visiblename: pdfminer
+  version: "20200726"
+  origversion: 20200726-1
   status: outdated
   maintainers:
     - python-modules-team@lists.alioth.debian.org
@@ -1616,6 +1598,24 @@
     - eriol@debian.org
   categories:
     - python
+- repo: pypi
+  srcname: pdfminer
+  binname: pdfminer
+  visiblename: pdfminer
+  version: "20191125"
+  origversion: null
+  status: legacy
+  summary: PDF parser and analyzer
+  maintainers:
+    - yusuke@shinyama.jp
+- repo: pypi
+  srcname: pdfminer.six
+  binname: pdfminer.six
+  visiblename: pdfminer.six
+  version: "20260107"
+  origversion: null
+  status: newest
+  summary: PDF parser and analyzer
 - repo: raspbian_oldstable
   subrepo: main
   srcname: pdfminer
